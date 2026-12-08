@@ -9,7 +9,7 @@ redirect_from:
 
 I am a second-year master's student in the [School of Software Technology](http://www.cst.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/), working at the [State Key Lab of CAD&CG](http://www.cad.zju.edu.cn/). I am advised by [Prof. Minfeng Zhu](https://minfengzhu.github.io/) in the [Visual Analytics and Intelligence Group](https://zjuvai.cn/). Before that, I received my bachelor's degree in Computer Science and Technology from [Southwest Jiaotong University](https://www.swjtu.edu.cn/) in 2025.
 
-My research interests include **post-training and agentic RL for LLM / VLM agents**, **neuro-symbolic planning**, and **agent evaluation and failure attribution**.
+My research interests include **state judgment, verification, and recovery for long-horizon agents**, and **agentic RL post-training and harness-model co-training**.
 
 Publications
 ======

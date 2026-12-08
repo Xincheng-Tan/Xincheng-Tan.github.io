@@ -26,9 +26,10 @@ author:
   name             : "Xincheng Tan"
   bio              : "M.S. student @ Zhejiang University"
   interests        : # shown as tags under the bio
-    - "LLM / VLM Agents"
+    - "Long-Horizon Agents"
+    - "Verification & Recovery"
     - "Agentic RL"
-    - "Neuro-Symbolic Planning"
+    - "Harness-Model Co-Training"
   location         : "Hangzhou, China"
   employer         : "Zhejiang University"
   uri              : https://xincheng-tan.github.io/
